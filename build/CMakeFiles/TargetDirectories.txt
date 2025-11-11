@@ -1,0 +1,3 @@
+/home/seaker/Documents/personal_projects/c++/hello_world/build/CMakeFiles/test_project.dir
+/home/seaker/Documents/personal_projects/c++/hello_world/build/CMakeFiles/edit_cache.dir
+/home/seaker/Documents/personal_projects/c++/hello_world/build/CMakeFiles/rebuild_cache.dir

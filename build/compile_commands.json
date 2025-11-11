@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/seaker/Documents/personal_projects/c++/hello_world/build",
+  "command": "/usr/bin/c++  -I/home/seaker/Documents/personal_projects/c++/hello_world/include -std=gnu++20 -o CMakeFiles/test_project.dir/src/main.cpp.o -c /home/seaker/Documents/personal_projects/c++/hello_world/src/main.cpp",
+  "file": "/home/seaker/Documents/personal_projects/c++/hello_world/src/main.cpp"
+}
+]
